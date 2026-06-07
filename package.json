@@ -59,6 +59,6 @@
     "adm-zip": "^0.5.17",
     "archive-type": "^4.0.0",
     "fs-extra": "^11.3.4",
-    "javascript-obfuscator": "^5.4.1"
+    "javascript-obfuscator": "^5.4.3"
   }
 }
